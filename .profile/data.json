@@ -1,13 +1,13 @@
 {
- "key": "7face78c",
+ "key": "9877e503",
  "stars": 0,
- "contributions": 3684,
- "repos": 8,
+ "contributions": 3749,
+ "repos": 9,
  "followers": 2,
  "languages": [
   [
    "HTML",
-   2510901
+   2518060
   ],
   [
    "TypeScript",
@@ -23,15 +23,15 @@
   ],
   [
    "JavaScript",
-   89528
+   302206
   ],
   [
    "Lua",
    84480
   ],
   [
-   "GLSL",
-   64622
+   "CSS",
+   66093
   ]
  ],
  "days": [
@@ -126,17 +126,21 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 62,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 17,
+  "current": 18,
   "longest": 35
  },
  "pins": [
@@ -171,6 +175,15 @@
   }
  ],
  "all": [
+  {
+   "name": "tarn-vaultwarden",
+   "url": "https://github.com/Alberviz/tarn-vaultwarden",
+   "text": "Vaultwarden / Bitwarden password manager extension for the Tarn browser",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
   {
    "name": "Alberviz",
    "url": "https://github.com/Alberviz/Alberviz",
