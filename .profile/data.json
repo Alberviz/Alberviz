@@ -1,37 +1,37 @@
 {
- "key": "799fcb25",
+ "key": "a6c7c12d",
  "stars": 0,
- "contributions": 3874,
+ "contributions": 3877,
  "repos": 10,
  "followers": 2,
  "languages": [
   [
+   "QML",
+   2648181
+  ],
+  [
    "HTML",
-   2522360
+   2525687
   ],
   [
    "TypeScript",
    1994374
   ],
   [
-   "QML",
-   1885514
-  ],
-  [
    "Python",
-   874630
+   1563240
   ],
   [
    "JavaScript",
-   374745
+   400621
   ],
   [
    "CSS",
-   99201
+   100860
   ],
   [
-   "Lua",
-   84480
+   "GLSL",
+   91641
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 14,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 35
  },
  "pins": [
@@ -147,7 +147,7 @@
    "text": "Hyprland + Quickshell (Caelestia) rice where every RGB peripheral follows the wallpaper's Material You palette — with reverse-engineered USB HID protocols for keyboards, mice and headsets.",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "QML",
    "topics": [
     "arch-linux",
     "caelestia",
@@ -247,7 +247,7 @@
    "text": "Hyprland + Quickshell (Caelestia) rice where every RGB peripheral follows the wallpaper's Material You palette — with reverse-engineered USB HID protocols for keyboards, mice and headsets.",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "QML",
    "topics": [
     "arch-linux",
     "caelestia",
